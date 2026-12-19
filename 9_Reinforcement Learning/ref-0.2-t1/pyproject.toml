@@ -1,0 +1,9 @@
+[project]
+name = "rl-ref-02"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jax[cuda12]",
+    "playground==0.2.0",
+]

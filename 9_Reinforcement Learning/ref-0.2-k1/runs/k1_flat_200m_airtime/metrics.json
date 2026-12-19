@@ -1,0 +1,253 @@
+{
+  "env_name": "K1JoystickFlatTerrain",
+  "seed": 0,
+  "num_timesteps": 200000000,
+  "reward_scale_overrides": [
+    "action_rate=-0.05",
+    "feet_air_time=5.0"
+  ],
+  "reward_scales": {
+    "action_rate": -0.05,
+    "alive": 0.25,
+    "ang_vel_xy": -0.15,
+    "base_height": 0.0,
+    "collision": -1.0,
+    "dof_acc": 0.0,
+    "dof_pos_limits": -1.0,
+    "dof_vel": 0.0,
+    "energy": 0.0,
+    "feet_air_time": 5.0,
+    "feet_clearance": 0.0,
+    "feet_distance": -1.0,
+    "feet_height": 0.0,
+    "feet_phase": 1.0,
+    "feet_slip": -0.25,
+    "joint_deviation_hip": -0.1,
+    "joint_deviation_knee": -0.1,
+    "lin_vel_z": 0.0,
+    "orientation": -1.0,
+    "pose": -1.0,
+    "stand_still": 0.0,
+    "termination": 0.0,
+    "torques": 0.0,
+    "tracking_ang_vel": 0.5,
+    "tracking_lin_vel": 1.0
+  },
+  "history": [
+    {
+      "step": 0,
+      "elapsed_s": 23.09,
+      "eval/episode_reward": 0.06679137051105499,
+      "eval/episode_reward_std": 0.07579473406076431,
+      "eval/avg_episode_length": 51.015625
+    },
+    {
+      "step": 10649600,
+      "elapsed_s": 156.66,
+      "eval/episode_reward": 0.8803858160972595,
+      "eval/episode_reward_std": 1.715453863143921,
+      "eval/avg_episode_length": 78.546875
+    },
+    {
+      "step": 21299200,
+      "elapsed_s": 273.49,
+      "eval/episode_reward": 8.63687515258789,
+      "eval/episode_reward_std": 8.207672119140625,
+      "eval/avg_episode_length": 361.7734375
+    },
+    {
+      "step": 31948800,
+      "elapsed_s": 385.94,
+      "eval/episode_reward": 22.008607864379883,
+      "eval/episode_reward_std": 11.765780448913574,
+      "eval/avg_episode_length": 715.953125
+    },
+    {
+      "step": 42598400,
+      "elapsed_s": 498.51,
+      "eval/episode_reward": 28.088943481445312,
+      "eval/episode_reward_std": 10.93932819366455,
+      "eval/avg_episode_length": 806.4140625
+    },
+    {
+      "step": 53248000,
+      "elapsed_s": 611.25,
+      "eval/episode_reward": 31.789682388305664,
+      "eval/episode_reward_std": 10.749801635742188,
+      "eval/avg_episode_length": 859.59375
+    },
+    {
+      "step": 63897600,
+      "elapsed_s": 724.1,
+      "eval/episode_reward": 34.02452087402344,
+      "eval/episode_reward_std": 9.237129211425781,
+      "eval/avg_episode_length": 891.8671875
+    },
+    {
+      "step": 74547200,
+      "elapsed_s": 837.2,
+      "eval/episode_reward": 34.75703430175781,
+      "eval/episode_reward_std": 8.81603717803955,
+      "eval/avg_episode_length": 902.859375
+    },
+    {
+      "step": 85196800,
+      "elapsed_s": 950.14,
+      "eval/episode_reward": 36.606109619140625,
+      "eval/episode_reward_std": 8.909613609313965,
+      "eval/avg_episode_length": 918.859375
+    },
+    {
+      "step": 95846400,
+      "elapsed_s": 1063.38,
+      "eval/episode_reward": 36.2520751953125,
+      "eval/episode_reward_std": 8.9176607131958,
+      "eval/avg_episode_length": 915.890625
+    },
+    {
+      "step": 106496000,
+      "elapsed_s": 1176.63,
+      "eval/episode_reward": 36.595584869384766,
+      "eval/episode_reward_std": 9.632274627685547,
+      "eval/avg_episode_length": 910.953125
+    },
+    {
+      "step": 117145600,
+      "elapsed_s": 1289.34,
+      "eval/episode_reward": 37.53762435913086,
+      "eval/episode_reward_std": 7.879255294799805,
+      "eval/avg_episode_length": 928.65625
+    },
+    {
+      "step": 127795200,
+      "elapsed_s": 1401.81,
+      "eval/episode_reward": 37.44879913330078,
+      "eval/episode_reward_std": 8.832147598266602,
+      "eval/avg_episode_length": 922.7890625
+    },
+    {
+      "step": 138444800,
+      "elapsed_s": 1514.3,
+      "eval/episode_reward": 37.7416877746582,
+      "eval/episode_reward_std": 8.521217346191406,
+      "eval/avg_episode_length": 924.203125
+    },
+    {
+      "step": 149094400,
+      "elapsed_s": 1626.88,
+      "eval/episode_reward": 38.57115936279297,
+      "eval/episode_reward_std": 7.494112968444824,
+      "eval/avg_episode_length": 944.8984375
+    },
+    {
+      "step": 159744000,
+      "elapsed_s": 1739.35,
+      "eval/episode_reward": 37.717491149902344,
+      "eval/episode_reward_std": 8.424764633178711,
+      "eval/avg_episode_length": 920.6796875
+    },
+    {
+      "step": 170393600,
+      "elapsed_s": 1852.04,
+      "eval/episode_reward": 38.127376556396484,
+      "eval/episode_reward_std": 7.902007102966309,
+      "eval/avg_episode_length": 934.0703125
+    },
+    {
+      "step": 181043200,
+      "elapsed_s": 1964.38,
+      "eval/episode_reward": 39.42155838012695,
+      "eval/episode_reward_std": 7.109283924102783,
+      "eval/avg_episode_length": 957.90625
+    },
+    {
+      "step": 191692800,
+      "elapsed_s": 2076.74,
+      "eval/episode_reward": 39.28382110595703,
+      "eval/episode_reward_std": 7.011862754821777,
+      "eval/avg_episode_length": 953.71875
+    },
+    {
+      "step": 202342400,
+      "elapsed_s": 2189.04,
+      "eval/episode_reward": 37.756103515625,
+      "eval/episode_reward_std": 8.803174018859863,
+      "eval/avg_episode_length": 929.4609375
+    }
+  ],
+  "final": {
+    "eval/walltime": 97.90703129768372,
+    "training/sps": 98525.71750000969,
+    "training/walltime": 2076.984325170517,
+    "training/entropy_loss": 0.063200943171978,
+    "training/kl_mean": 0.04136136174201965,
+    "training/learning_rate": 0.0003000000142492354,
+    "training/policy_dist_max_loc": 3.6081249713897705,
+    "training/policy_dist_max_std": 2.119157075881958,
+    "training/policy_dist_mean_loc": -0.0032529185991734266,
+    "training/policy_dist_mean_std": 0.18098360300064087,
+    "training/policy_dist_min_loc": -2.556725025177002,
+    "training/policy_dist_min_std": 0.027175139635801315,
+    "training/policy_loss": -0.006049190182238817,
+    "training/total_loss": 0.05764167010784149,
+    "training/v_loss": 0.0004899116465821862,
+    "eval/episode_reward": 37.756103515625,
+    "eval/episode_reward/action_rate": -81.98368072509766,
+    "eval/episode_reward/alive": 232.365234375,
+    "eval/episode_reward/ang_vel_xy": -36.421260833740234,
+    "eval/episode_reward/base_height": 0.0,
+    "eval/episode_reward/collision": -2.34375,
+    "eval/episode_reward/dof_acc": 0.0,
+    "eval/episode_reward/dof_pos_limits": -0.14941082894802094,
+    "eval/episode_reward/dof_vel": 0.0,
+    "eval/episode_reward/energy": 0.0,
+    "eval/episode_reward/feet_air_time": 24.331249237060547,
+    "eval/episode_reward/feet_clearance": 0.0,
+    "eval/episode_reward/feet_distance": -9.721170425415039,
+    "eval/episode_reward/feet_height": 0.0,
+    "eval/episode_reward/feet_phase": 840.4786376953125,
+    "eval/episode_reward/feet_slip": -103.95646667480469,
+    "eval/episode_reward/joint_deviation_hip": -15.356002807617188,
+    "eval/episode_reward/joint_deviation_knee": -52.33785629272461,
+    "eval/episode_reward/lin_vel_z": 0.0,
+    "eval/episode_reward/orientation": -5.668139457702637,
+    "eval/episode_reward/pose": -71.51670837402344,
+    "eval/episode_reward/stand_still": 0.0,
+    "eval/episode_reward/termination": 0.0,
+    "eval/episode_reward/torques": 0.0,
+    "eval/episode_reward/tracking_ang_vel": 375.38287353515625,
+    "eval/episode_reward/tracking_lin_vel": 781.0205078125,
+    "eval/episode_swing_peak": 30.670183181762695,
+    "eval/episode_reward_std": 8.803174018859863,
+    "eval/episode_reward/action_rate_std": 14.009342193603516,
+    "eval/episode_reward/alive_std": 49.367225646972656,
+    "eval/episode_reward/ang_vel_xy_std": 16.0069637298584,
+    "eval/episode_reward/base_height_std": 0.0,
+    "eval/episode_reward/collision_std": 5.160604000091553,
+    "eval/episode_reward/dof_acc_std": 0.0,
+    "eval/episode_reward/dof_pos_limits_std": 0.22905245423316956,
+    "eval/episode_reward/dof_vel_std": 0.0,
+    "eval/episode_reward/energy_std": 0.0,
+    "eval/episode_reward/feet_air_time_std": 15.128626823425293,
+    "eval/episode_reward/feet_clearance_std": 0.0,
+    "eval/episode_reward/feet_distance_std": 6.6041646003723145,
+    "eval/episode_reward/feet_height_std": 0.0,
+    "eval/episode_reward/feet_phase_std": 184.93846130371094,
+    "eval/episode_reward/feet_slip_std": 38.95740509033203,
+    "eval/episode_reward/joint_deviation_hip_std": 7.348150253295898,
+    "eval/episode_reward/joint_deviation_knee_std": 16.465181350708008,
+    "eval/episode_reward/lin_vel_z_std": 0.0,
+    "eval/episode_reward/orientation_std": 4.16428279876709,
+    "eval/episode_reward/pose_std": 20.59528350830078,
+    "eval/episode_reward/stand_still_std": 0.0,
+    "eval/episode_reward/termination_std": 0.0,
+    "eval/episode_reward/torques_std": 0.0,
+    "eval/episode_reward/tracking_ang_vel_std": 84.13417053222656,
+    "eval/episode_reward/tracking_lin_vel_std": 183.79330444335938,
+    "eval/episode_swing_peak_std": 10.104618072509766,
+    "eval/avg_episode_length": 929.4609375,
+    "eval/std_episode_length": 197.46890258789062,
+    "eval/epoch_eval_time": 4.141092538833618,
+    "eval/sps": 30909.717375224976
+  }
+}

@@ -1,0 +1,16 @@
+[project]
+name = "rl-ref-02-k1"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "jax[cuda12]",
+    "matplotlib>=3.11.2",
+    "mediapy>=1.2.7",
+    "playground==0.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
